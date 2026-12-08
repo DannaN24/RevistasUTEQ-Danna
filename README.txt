@@ -44,7 +44,7 @@ Desarrollar una aplicación móvil que facilite el acceso a la información cien
 Pantalla principal donde se muestran las revistas científicas disponibles, junto con su logotipo, nombre y descripción. El usuario puede seleccionar una revista para consultar sus ediciones.
 
 <p align="center">
-  <img src="capturas/revistas.webp" width="280">
+  <img src="Revistas cientificas.png" width="280">
 </p>
 
 ### 2. Ediciones de la revista
@@ -52,7 +52,7 @@ Pantalla principal donde se muestran las revistas científicas disponibles, junt
 Permite visualizar las diferentes ediciones de la revista seleccionada, incluyendo su portada, volumen, número, año, fecha de publicación y DOI.
 
 <p align="center">
-  <img src="capturas/ediciones.webp" width="280">
+  <img src="Ediciones de revistas.png" width="280">
 </p>
 
 ### 3. Artículos científicos
@@ -60,7 +60,7 @@ Permite visualizar las diferentes ediciones de la revista seleccionada, incluyen
 Presenta los artículos correspondientes a la edición seleccionada, mostrando información sobre sus autores, títulos y fechas de publicación. También permite descargar los documentos en PDF o consultar su contenido en HTML.
 
 <p align="center">
-  <img src="capturas/articulos.webp" width="280">
+  <img src="Articulos.png" width="280">
 </p>
 
 ## Resultados obtenidos
